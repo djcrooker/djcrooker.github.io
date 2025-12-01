@@ -1,18 +1,18 @@
 PROFESSIONAL EXPERIENCE
 
-Rohvi in Charlottesville VA
-Machine Learning Engineer during 2018 - 2020
+Rohvi (Charlottesville VA)
+Machine Learning Engineer, 2018 - 2020
 
-In-Q-Tel Menlo Park CA
-Machine Learning Engineer during 2015 - 2018
+In-Q-Tel (Menlo Park CA)
+Machine Learning Engineer, 2015 - 2018
 
 PUBLICATIONS
 
-Articles available at medium.com/@davidcrooker
+Articles available at [Medium][(medium.com/@davidcrooker)
 
-Doc2Vec to Assess Semantic Similarity in Source Code
-Three Things We Learned About Applying Word Vectors to Computer Logs
-Five Things to Know about Databases that Leverage Partially Homomorphic Encryption
+Doc2Vec to Assess Semantic Similarity in Source Code  
+Three Things We Learned About Applying Word Vectors to Computer Logs  
+Five Things to Know about Databases that Leverage Partially Homomorphic Encryption  
 
 EDUCATION
 
